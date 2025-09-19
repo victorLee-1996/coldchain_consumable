@@ -1,0 +1,85 @@
+/* 流程节点相关动画 */
+@keyframes colorFlow {
+  0% {
+    background: linear-gradient(90deg, 
+      rgba(59, 130, 246, 0.8) 0%, 
+      rgba(99, 102, 241, 0.9) 10%, 
+      rgba(139, 92, 246, 1) 20%, 
+      rgba(59, 130, 246, 0.8) 30%, 
+      rgba(34, 197, 94, 0.7) 40%, 
+      rgba(59, 130, 246, 0.8) 50%, 
+      rgba(99, 102, 241, 0.9) 60%, 
+      rgba(139, 92, 246, 1) 70%, 
+      rgba(59, 130, 246, 0.8) 80%, 
+      rgba(34, 197, 94, 0.7) 90%, 
+      rgba(59, 130, 246, 0.8) 100%
+    );
+    background-size: 200% 100%;
+    background-position: -100% 0;
+  }
+  100% {
+    background: linear-gradient(90deg, 
+      rgba(59, 130, 246, 0.8) 0%, 
+      rgba(99, 102, 241, 0.9) 10%, 
+      rgba(139, 92, 246, 1) 20%, 
+      rgba(59, 130, 246, 0.8) 30%, 
+      rgba(34, 197, 94, 0.7) 40%, 
+      rgba(59, 130, 246, 0.8) 50%, 
+      rgba(99, 102, 241, 0.9) 60%, 
+      rgba(139, 92, 246, 1) 70%, 
+      rgba(59, 130, 246, 0.8) 80%, 
+      rgba(34, 197, 94, 0.7) 90%, 
+      rgba(59, 130, 246, 0.8) 100%
+    );
+    background-size: 200% 100%;
+    background-position: 100% 0;
+  }
+}
+
+@keyframes arrowGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px rgba(59, 130, 246, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 8px rgba(139, 92, 246, 0.6));
+  }
+}
+
+@keyframes flowingDots {
+  0% {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(60px);
+    opacity: 0;
+  }
+}
+
+/* 流程节点动画类名 */
+.color-flow {
+  animation: colorFlow 2.5s ease-in-out infinite;
+}
+
+.arrow-glow {
+  animation: arrowGlow 2.5s ease-in-out infinite;
+}
+
+.flowing-dot {
+  animation: flowingDots 2s linear infinite;
+}
+
+.flowing-dot:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.flowing-dot:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.flowing-dot:nth-child(4) {
+  animation-delay: 0.9s;
+}

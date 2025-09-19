@@ -1,0 +1,436 @@
+/* 导入其他样式文件 */
+@import './animations.css';
+@import './process-node.css';
+@import './modal.css';
+
+/* 全局样式 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+/* 页面基础样式 */
+.page-container {
+  min-height: 1024px;
+  background-color: white;
+}
+
+/* 头部区域样式 */
+.hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 50%, #312e81 100%);
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+/* 网格背景样式 */
+.grid-background {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm10 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* 装饰元素样式 */
+.decoration-circle-1 {
+  position: absolute;
+  top: 40px;
+  right: 120px;
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  border-radius: 50%;
+  filter: blur(48px);
+}
+
+.decoration-circle-2 {
+  position: absolute;
+  bottom: 20px;
+  left: 60px;
+  width: 250px;
+  height: 250px;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  border-radius: 50%;
+  filter: blur(32px);
+}
+
+.decoration-circle-3 {
+  position: absolute;
+  top: 80px;
+  left: 300px;
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(90deg, #67e8f9, #3b82f6);
+  border-radius: 50%;
+}
+
+/* 几何装饰元素 */
+.decoration-square-1 {
+  position: absolute;
+  top: 120px;
+  right: 200px;
+  width: 60px;
+  height: 60px;
+  border: 2px solid white;
+  border-radius: 12px;
+}
+
+.decoration-circle-small-1 {
+  position: absolute;
+  bottom: 80px;
+  right: 80px;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #67e8f9;
+  border-radius: 50%;
+}
+
+.decoration-square-2 {
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  width: 80px;
+  height: 80px;
+  border: 1px solid white;
+  border-radius: 16px;
+}
+
+/* 点状装饰 */
+.decoration-dot-1 {
+  position: absolute;
+  top: 140px;
+  left: 150px;
+  width: 8px;
+  height: 8px;
+  background-color: #67e8f9;
+  border-radius: 50%;
+}
+
+.decoration-dot-2 {
+  position: absolute;
+  bottom: 120px;
+  left: 200px;
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.decoration-dot-3 {
+  position: absolute;
+  top: 80px;
+  right: 300px;
+  width: 10px;
+  height: 10px;
+  background-color: #93c5fd;
+  border-radius: 50%;
+}
+
+/* 新增装饰元素 */
+.decoration-circle-4 {
+  position: absolute;
+  top: 200px;
+  left: 100px;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  border-radius: 50%;
+  filter: blur(32px);
+}
+
+.decoration-circle-5 {
+  position: absolute;
+  bottom: 150px;
+  right: 150px;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(90deg, #22c55e, #3b82f6);
+  border-radius: 50%;
+  filter: blur(16px);
+}
+
+/* 标题样式 */
+.main-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 12px;
+  line-height: 48px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #bfdbfe;
+  margin-bottom: 24px;
+  font-weight: 300;
+  text-align: center;
+}
+
+/* 特色标签样式 */
+.feature-tags {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.feature-tag {
+  display: flex;
+  align-items: center;
+  padding: 6px 14px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.feature-tag-icon {
+  color: #86efac;
+  font-size: 12px;
+  margin-right: 6px;
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-tag-text {
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* 核心数据展示样式 */
+.core-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #bfdbfe;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 36px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* 工作流程图区域样式 */
+.process-section {
+  padding: 40px 0;
+  background-color: #f9fafb;
+  position: relative;
+  overflow: visible;
+}
+
+.process-decoration-line-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #bfdbfe, transparent);
+}
+
+.process-decoration-line-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #bfdbfe, transparent);
+}
+
+.process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.process-flow {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  overflow: visible;
+}
+
+.process-nodes {
+  display: flex;
+  align-items: center;
+  min-width: max-content;
+  overflow: visible;
+}
+
+/* 底部信息样式 */
+.footer-section {
+  background-color: #1f2937;
+  padding: 40px 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-logo-main {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.footer-logo-jdl {
+  color: #e3393c;
+  font-weight: 900;
+  font-size: 48px;
+  margin-right: 16px;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.footer-logo-chinese {
+  color: #e3393c;
+  font-weight: bold;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.footer-divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.footer-divider-line {
+  width: 80px;
+  height: 2px;
+  background-color: #e3393c;
+}
+
+.footer-divider-text {
+  margin: 0 20px;
+  color: #e3393c;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+}
+
+.footer-description {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 30px 15px;
+  }
+  
+  .main-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  
+  .subtitle {
+    font-size: 16px;
+  }
+  
+  .core-stats {
+    gap: 20px;
+  }
+  
+  .stat-number {
+    font-size: 24px;
+  }
+  
+  .feature-tags {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .process-nodes {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .footer-logo-jdl {
+    font-size: 36px;
+  }
+  
+  .footer-logo-chinese {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .decoration-circle-1,
+  .decoration-circle-2,
+  .decoration-circle-3,
+  .decoration-circle-4,
+  .decoration-circle-5 {
+    display: none;
+  }
+  
+  .hero-content {
+    padding: 20px 10px;
+  }
+  
+  .main-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .core-stats {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .stat-divider {
+    width: 36px;
+    height: 1px;
+  }
+}

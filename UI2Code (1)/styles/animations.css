@@ -1,0 +1,131 @@
+/* 浮动动画效果 */
+@keyframes float1 {
+  0%, 100% { 
+    transform: translate(0, 0) scale(1);
+    opacity: 0.08;
+  }
+  50% { 
+    transform: translate(20px, -15px) scale(1.1);
+    opacity: 0.12;
+  }
+}
+
+@keyframes float2 {
+  0%, 100% { 
+    transform: translate(0, 0) scale(1);
+    opacity: 0.06;
+  }
+  50% { 
+    transform: translate(-15px, 10px) scale(0.9);
+    opacity: 0.1;
+  }
+}
+
+@keyframes float3 {
+  0%, 100% { 
+    transform: translate(0, 0);
+    opacity: 0.15;
+  }
+  50% { 
+    transform: translate(10px, -8px);
+    opacity: 0.25;
+  }
+}
+
+/* 旋转动画效果 */
+@keyframes rotate {
+  0% { 
+    transform: rotate(45deg);
+    opacity: 0.1;
+  }
+  50% { 
+    transform: rotate(90deg);
+    opacity: 0.15;
+  }
+  100% { 
+    transform: rotate(135deg);
+    opacity: 0.1;
+  }
+}
+
+@keyframes rotateReverse {
+  0% { 
+    transform: rotate(12deg);
+    opacity: 0.08;
+  }
+  50% { 
+    transform: rotate(-12deg);
+    opacity: 0.12;
+  }
+  100% { 
+    transform: rotate(12deg);
+    opacity: 0.08;
+  }
+}
+
+/* 脉冲动画效果 */
+@keyframes pulse {
+  0%, 100% { 
+    opacity: 0.2;
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.4;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes pulse2 {
+  0%, 100% { 
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.35;
+    transform: scale(0.9);
+  }
+}
+
+@keyframes pulse3 {
+  0%, 100% { 
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
+}
+
+/* 动画类名 */
+.float-1 {
+  animation: float1 6s ease-in-out infinite;
+}
+
+.float-2 {
+  animation: float2 8s ease-in-out infinite;
+}
+
+.float-3 {
+  animation: float3 4s ease-in-out infinite;
+}
+
+.rotate-anim {
+  animation: rotate 10s linear infinite;
+}
+
+.rotate-reverse {
+  animation: rotateReverse 12s ease-in-out infinite;
+}
+
+.pulse-1 {
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.pulse-2 {
+  animation: pulse2 4s ease-in-out infinite;
+}
+
+.pulse-3 {
+  animation: pulse3 5s ease-in-out infinite;
+}
